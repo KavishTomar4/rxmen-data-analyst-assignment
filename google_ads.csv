@@ -1,0 +1,13 @@
+Campaign report
+"November 1, 2025 - February 10, 2026"
+Campaign status,Campaign,Budget,Budget name,Budget type,Currency code,Status,Status reasons,Campaign group,Cost,Impr.,Clicks,CTR,Target CPC,Avg. CPC,Search lost IS (rank),Search lost IS (budget)
+Enabled,[Acme]_ProductA&ProductB_Search_ROI_6th December'25,4866.20, --,Daily,INR,Eligible (Limited),limited by budget, --,7142.81,87181,287,0.33%, --,24.89, --, --
+Paused,[Portal]_Generic_Search_RegionB_27th March,6605.97, --,Daily,INR,Paused,campaign paused, --,3879.62,29014,471,1.62%, --,8.24, --, --
+Paused,Aug_Leads_PMax,8337.96, --,Daily,INR,Paused,campaign paused, --,3096.92,99114,631,0.64%, --,4.91, --, --
+Enabled,Product_RegionA_Search_26_August,718.22, --,Daily,INR,Eligible (Limited),limited by budget, --,687.68,91698,2063,2.25%, --,0.33, --, --
+Paused,[Portal Build]_Search_RegionA_Dec 11 2024,12435.35, --,Daily,INR,Paused,campaign paused, --,546.79,78945,3017,3.82%, --,0.18, --, --
+Paused,[Portal]_Brand_Search_Region1_Jan 7 2025,9433.69, --,Daily,INR,Paused,campaign paused, --,1740.52,18819,1472,7.82%, --,1.18, --, --
+Paused,Generic_Search_RegionB_27th March,10079.82, --,Daily,INR,Paused,campaign paused, --,2829.52,96734,930,0.96%, --,3.04, --, --
+Paused,Sign_Up(Event)_All_Regions_15th October'25,10409.42, --,Daily,INR,Paused,campaign paused, --,4604.53,17588,2951,16.78%, --,1.56, --, --
+Paused,[Acme]_Generic_Search_All_Regions_15th October'25,796.38, --,Daily,INR,Paused,campaign paused, --,1335.01,25184,2339,9.29%, --,0.57, --, --
+Paused,[Portal Build]_Search_RegionB_2nd April,3821.08, --,Daily,INR,Paused,campaign paused, --,4101.87,85038,1023,1.2%, --,4.01, --, --

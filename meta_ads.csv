@@ -1,0 +1,21 @@
+Campaign name,Ad name,Ad set name,Amount spent (INR),Amount with 18% GST,Impressions,Reach,Frequency,Link clicks,CTR (all),CPC (cost per link click),"CPM (cost per 1,000 impressions)","Cost per 1,000 Accounts Centre accounts reached",Reporting starts,Reporting ends
+CBO_Broad_Product_Oct'2025,01_Display_Creative_A_Jan26,07_Static_set_Artboard_6th_Nov'2025,2030.39,2395.8602,34568,16837,1.13,481,1.39,4.22,58.74,120.59,2025-11-01,2026-02-12
+CBO_Broad_Product_Oct'2025,02_Display_Creative_B_Jan26,05_Display_Static_set_27th_oct'2025,1988.09,2345.9462,14119,29171,1.71,500,3.54,3.98,140.81,68.15,2025-11-01,2026-02-12
+CBO_Broad_Product_Oct'2025,04_Static_Headline_V1_05th_Jan26,07_Static_set_Artboard_6th_Nov'2025,2305.93,2720.9974,15462,35320,1.55,434,2.81,5.31,149.14,65.29,2025-11-01,2026-02-12
+CBO_Broad_Product_Oct'2025,01_Static_Headline_Short,05_Display_Static_set_27th_oct'2025,840.70,992.026,22481,393,1.62,399,1.77,2.11,37.4,2139.19,2025-11-01,2026-02-12
+CBO_Broad_Product_Oct'2025,07_Display_Theme_English,39_Display_series_29th_Jan'2026,1740.42,2053.6956,35366,24852,1.32,278,0.79,6.26,49.21,70.03,2025-11-01,2026-02-12
+CBO_Broad_Product_Oct'2025,03_Display_Theme_Quit_V1,07_Static_set_Artboard_6th_Nov'2025,97.27,114.7786,8252,18984,1.44,86,1.04,1.13,11.79,5.12,2025-11-01,2026-02-12
+CBO_Broad_Product_Oct'2025,05_Display_Theme_40pct_v1,02_Display_set_13th_Oct'2025,4289.04,5061.0672,14363,33949,1.53,230,1.6,18.65,298.62,126.34,2025-11-01,2026-02-12
+CBO_Broad_Product_Oct'2025,11_Display_Theme_60sec_22nd_oct,39_Display_series_29th_Jan'2026,2113.05,2493.399,37669,15348,1.59,318,0.84,6.64,56.1,137.68,2025-11-01,2026-02-12
+CBO_Broad_Product_Oct'2025,01_Display_Text_bottom_timing,07_Static_set_Artboard_6th_Nov'2025,285.01,336.3118,34025,8785,1.07,75,0.22,3.8,8.38,32.44,2025-11-01,2026-02-12
+CBO_Broad_Product_Oct'2025,06_Display_Theme_Better_performance,05_Display_Static_set_27th_oct'2025,4702.62,5549.0916,4935,29836,1.01,486,9.85,9.68,952.91,157.62,2025-11-01,2026-02-12
+Test_CBO_Product_Feb'26,01_Display_Creative_A_Jan26,01_Static_set_13th_oct'2025,1811.70,2137.806,43929,14279,1.07,198,0.45,9.15,41.24,126.88,2025-11-01,2026-02-12
+Test_CBO_Product_Feb'26,02_Display_Creative_B_Jan26,05_Display_Static_set_27th_oct'2025,3017.12,3560.2016,12702,30366,1.54,271,2.13,11.13,237.53,99.36,2025-11-01,2026-02-12
+Test_CBO_Product_Feb'26,04_Static_Headline_V1_05th_Jan26,05_Display_Static_set_27th_oct'2025,122.37,144.3966,39412,3419,1.81,334,0.85,0.37,3.1,35.79,2025-11-01,2026-02-12
+Test_CBO_Product_Feb'26,01_Static_Headline_Short,01_Static_set_13th_oct'2025,2651.29,3128.5222,38368,16898,1.75,167,0.44,15.88,69.1,156.9,2025-11-01,2026-02-12
+Test_CBO_Product_Feb'26,07_Display_Theme_English,39_Display_series_29th_Jan'2026,921.36,1087.2048,9456,6174,1.98,215,2.27,4.29,97.44,149.23,2025-11-01,2026-02-12
+Test_CBO_Product_Feb'26,03_Display_Theme_Quit_V1,07_Static_set_Artboard_6th_Nov'2025,972.81,1147.9158,36544,6483,1.67,494,1.35,1.97,26.62,150.06,2025-11-01,2026-02-12
+Test_CBO_Product_Feb'26,05_Display_Theme_40pct_v1,02_Display_set_13th_Oct'2025,607.81,717.2158,10707,22607,1.09,162,1.51,3.75,56.77,26.89,2025-11-01,2026-02-12
+Test_CBO_Product_Feb'26,11_Display_Theme_60sec_22nd_oct,07_Static_set_Artboard_6th_Nov'2025,808.89,954.4902,48845,14960,1.48,51,0.1,15.86,16.56,54.07,2025-11-01,2026-02-12
+Test_CBO_Product_Feb'26,01_Display_Text_bottom_timing,07_Static_set_Artboard_6th_Nov'2025,4061.33,4792.3694,36710,17133,1.96,235,0.64,17.28,110.63,237.05,2025-11-01,2026-02-12
+Test_CBO_Product_Feb'26,06_Display_Theme_Better_performance,07_Static_set_Artboard_6th_Nov'2025,1359.14,1603.7852,31611,10427,1.08,230,0.73,5.91,43.0,130.35,2025-11-01,2026-02-12
